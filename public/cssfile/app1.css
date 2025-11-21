@@ -1,0 +1,138 @@
+body
+{
+    background-color: #f1f1f1 !important;
+
+}
+.form-holder{
+    margin-top: 30%;
+    margin-bottom: 30%;
+
+}
+/* app1.css */
+
+/* Add a background color to the body */
+body {
+    background-color: #f8f9fa; /* Light gray background color */
+}
+
+/* Style the card container */
+.card.form-holder {
+    background-color: #ffffff; /* White background color */
+    border: 1px solid #dee2e6; /* Border color */
+    border-radius: 10px; /* Border radius for rounded corners */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Box shadow for a subtle effect */
+}
+
+/* Style the form */
+
+.card-body .form-group label{
+    text-align: left; /* Center-align the form elements */
+}
+
+.card-body  h1 {
+    color: rgb(243, 140, 6); ; /* Orange text color */
+    text-align: center;
+}
+
+/* Style the form inputs */
+.form-group label {
+    color: rgb(243, 140, 6); /* Orange text color for labels */
+
+}
+
+.form-control {
+    border: 1px solid rgb(243, 140, 6); ; /* Orange border for form controls */
+}
+
+/* Style the submit button */
+input[type="submit"] {
+    background-color: rgb(243, 140, 6); ; /* Orange background color for the submit button */
+    color: #ffffff; /* White text color for the submit button */
+    border: none; /* Remove button border */
+    padding: 10px 20px; /* Add padding for a comfortable size */
+    cursor: pointer; /* Add pointer cursor on hover */
+    border-radius: 5px; /* Border radius for rounded corners */
+}
+
+input[type="submit"]:hover {
+    background-color: rgb(243, 140, 6); ; /* Darker orange on hover */
+}
+
+/* Style links */
+a {
+    color:rgb(243, 140, 6); ; /* Orange text color for links */
+}
+
+a:hover {
+    text-decoration: none; /* Remove underline on hover */
+    color: rgb(243, 140, 6); ; /* Darker orange on hover */
+}
+.dashboard {
+    display: flex;
+    align-items: stretch;
+    width: auto;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #575555;
+    color: #fff;
+    padding: 20px;
+}
+.sidebar header{
+    border-radius: 7px;
+}
+.sidebar li{
+    border-radius: 7px;
+}
+.sidebar li:hover{
+    background-color:  rgb(243, 140, 6);
+}
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.dashboard-stats {
+    display: flex;
+    justify-content: space-evenly; /* Adjust the space between stat boxes */
+    margin-left: 25%;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+
+    padding: 10px;
+    background-color: #f90;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.stat-box:hover {
+    background-color: #f60;
+}
+
+.stat-icon {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.stat-info {
+    text-align: center;
+}
+.dashboard-card {
+
+    background-color: #ff8c00; /* Orange color */
+    color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.dashboard-card:hover {
+    background-color: #e07b00; /* Darker shade of orange on hover */
+}

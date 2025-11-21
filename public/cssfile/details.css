@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Concert+One&family=Poppins&display=swap');
+
+
+
+body {
+
+
+    background-position: center;
+
+}
+
+
+
+h1 {
+    margin-top: 150px;
+    font-family: 'Concert One', cursive;
+    padding: 2%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(238, 158, 9);
+}
+
+.bake {
+    background-color: rgb(238, 158, 9);
+    border-radius: 1%;
+    margin: 2%;
+}
+
+.bake {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bake .img {
+    margin-left: 1rem;
+}
+
+.bake .recipes {
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+
+.bake .recipes ul {
+    list-style: none;
+}
+
+.bake .recipes ul li {
+    background-color: rgb(224, 127, 30);
+    margin-top: 10px;
+    display: flex;
+    width: 100%;
+    height: fit-content;
+    border-radius: 0.5%;
+    margin-bottom: 1rem;
+    object-fit: cover;
+    padding: 1.5%;
+    gap: 2px;
+}
+
+.bake .recipes ul li img {
+    width: 120px;
+    height: 88px;
+}
+
+.bake .recipes ul li a {
+    text-decoration: none;
+    margin-left: 3%;
+    font-family: 'Concert One', cursive;
+    font-size: 1.2rem;
+}
+
+.bake .recipes ul li p {
+    width: 100%;
+    padding-left: 3%;
+    font-family: 'Concert One', cursive;
+    flex-wrap: wrap;
+
+}
+
+.bake .recipes ul li button {
+    cursor: pointer;
+    font-family: 'Concert One', cursive;
+    font-size: 17px;
+    background-color: rgb(224, 127, 30);
+    border: none;
+    color: rgb(224, 127, 30);
+    flex-wrap: wrap;
+    display: contents;
+}
+
+
+.bake .recipes ul li button a {
+    display: flex;
+    font-size: 16px;
+    color: rgb(224, 127, 30);
+    flex-wrap: wrap;
+}
+
+.bake .recipes ul li button a:hover,
+.bake .recipes ul li button a:active {
+    color: rgb(141, 73, 1);
+}
+
+.brown {
+    color: rgb(141, 73, 1);
+}
+
+
+.container4 {
+    margin-top: 250px;
+    position: relative;
+    background-color: #ce6719;
+    color: #fff;
+    width: calc(50% - 32px);
+    height: auto;
+    padding: 32px;
+    margin: 0 auto 4em auto;
+    font-family: 'Concert One', cursive;
+    cursor: pointer;
+    border-radius: 1%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.imag-recipe {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.imag-recipe img {
+    width: 360px;
+    height: 330px;
+    border-radius: 2%;
+    border: rgb(141, 73, 1) 4px solid;
+    transition: transform 0.3s ease;
+}
+
+.imag-recipe img:hover {
+    transform: scale(1.1);
+}
+
+.highlight {
+    border: 0.1em dotted rgb(141, 73, 1);;
+    margin-top: 0.2em;
+    display: flex;
+    padding: 0.5rem;
+    gap: 10px;
+    margin-bottom: 1em;
+}
+
+.Ingredients {
+    display: grid;
+    width: fit-content;
+    height: auto;
+    overflow: hidden;
+}
+
+.details h3 {
+    margin-bottom: 0.5em;
+    color:black;
+}
+
+hr {
+    background-color: #fff;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2px;
+    height: 20px;
+    width: 100%;
+    color: #fff;
+    background-color: rgb(141, 73, 1);
+    position: fixed;
+    bottom: 0;
+}
+
+@media (max-width: 768px) {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    header nav {
+        max-width: 100%
+    }
+
+    body {
+        background-image: url("Images/Wallpaper-House.com_223381.jpg");
+        height: 100vh;
+        width: fit-content;
+    }
+
+    .bake {
+        display: grid;
+        grid-template-rows: repeat(1, 1fr);
+        max-width: 100%;
+        margin: 1%;
+    }
+
+    .bake .img {
+        margin: 1rem;
+    }
+
+    .img img {
+        width: 100%;
+    }
+
+    .bake .recipes ul li {
+        width: 100%;
+        height: auto;
+    }
+    .container {
+        width: fit-content;
+    }
+}
